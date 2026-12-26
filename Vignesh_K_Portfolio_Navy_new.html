@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vignesh K | Data Analyst Portfolio</title>
+<style>
+:root{--tx:#f5f3ff;--mu:#b7b0dd;--ac:#c4b5fd;--ac2:#67e8f9;--pk:#f0abfc;--cd:rgba(255,255,255,.07);--bd:rgba(255,255,255,.14)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:linear-gradient(135deg,#0f0c29,#302b63 55%,#24243e);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+.deck{position:absolute;inset:0;padding-top:env(safe-area-inset-top,0px)}
+.s{position:absolute;inset:0 0 76px 0;overflow-y:auto;padding:34px 22px 20px;opacity:0;visibility:hidden;transform:translateX(40px);transition:.4s}
+.s.on{opacity:1;visibility:visible;transform:none}
+.s.out{transform:translateX(-40px)}
+.in{max-width:980px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center}
+.k{color:var(--ac2);font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+h1{font-size:clamp(2.6rem,9vw,5rem);line-height:1.05;margin:0 0 14px;letter-spacing:-.03em;background:linear-gradient(90deg,#fff,var(--ac) 60%,var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15;margin:0 0 20px;letter-spacing:-.02em}
+.lead{font-size:1.1rem;color:var(--mu);max-width:640px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:11px 20px;border-radius:99px;font-weight:600;font-size:14px;border:1px solid var(--bd);background:var(--cd);cursor:pointer;color:var(--tx);font-family:inherit}
+.btn.p{background:linear-gradient(90deg,#8b5cf6,#d946ef);border-color:transparent}
+.btn:hover{border-color:var(--ac)}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:28px}
+.kp div{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:16px}
+.kp b{display:block;font-size:1.9rem;color:var(--ac2)}.kp span{font-size:13px;color:var(--mu)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.c{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.c h3{margin:0;font-size:1.02rem}
+.c p{margin:0;color:var(--mu);font-size:14px}
+.c .q{font-style:italic}
+.c a.l{margin-top:auto;padding-top:6px;color:var(--ac2);font-weight:700;font-size:14px}
+.t{display:flex;gap:6px;flex-wrap:wrap}
+.t span{background:rgba(196,181,253,.15);color:var(--ac);padding:2px 10px;border-radius:99px;font-size:12px;font-weight:600}
+.pill{display:inline-block;margin:0 8px 10px 0;padding:8px 14px;border-radius:99px;border:1px solid var(--bd);background:var(--cd);font-size:14px}
+.pill:hover{border-color:var(--ac2);color:var(--ac2)}
+.ed{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:18px;margin-bottom:12px}
+.ed b{font-size:1.1rem}.ed p{margin:2px 0;color:var(--mu)}
+.sk .c h3{color:var(--ac);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+.note{font-size:12px;color:var(--mu);margin-top:14px}
+.bar{position:absolute;left:0;right:0;bottom:0;height:76px;padding:0 16px env(safe-area-inset-bottom,0px);display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(10,8,30,.7);backdrop-filter:blur(8px);border-top:1px solid var(--bd)}
+.nb{width:46px;height:46px;border-radius:50%;border:1px solid var(--bd);background:var(--cd);color:#fff;font-size:20px;cursor:pointer}
+.nb:disabled{opacity:.3}
+.mid{text-align:center;flex:1}
+.mid small{display:block;color:var(--mu);font-size:12px}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:4px;flex-wrap:wrap}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);cursor:pointer}
+.dots i.on{background:var(--ac2);width:22px;border-radius:99px}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--tx:#0f1f3d;--mu:#52617a;--ac:#0f766e;--ac2:#0f766e;--pk:#0f766e;--cd:#fff;--bd:#dbe4ee}
+body{background:#eef4f8;font-family:Poppins,system-ui,sans-serif}
+h1{background:none;color:var(--tx)}
+.k{display:inline-block;align-self:flex-start;background:#0f1f3d;color:#fff;padding:4px 12px;border-radius:6px}
+.c,.ed,.kp div{box-shadow:0 6px 18px rgba(15,31,61,.08)}
+.c{border-top:4px solid var(--ac)}
+.t span{background:#d9f2ee}
+.btn.p{background:var(--ac);color:#fff}
+.bar{background:#0f1f3d;--tx:#fff;--mu:#b9c6dc;--bd:#31456b;--cd:#1c2f55;--ac2:#2dd4bf}
+.nb{color:#fff}.mid{color:#fff}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+<section class="s"><div class="in">
+  <div class="k">Data Analyst Portfolio</div>
+  <h1>Vignesh K</h1>
+  <p class="lead">Data Analyst · Power BI · SQL · Python · Tableau.<br>I turn raw data into dashboards and decisions.</p>
+  <div class="row"><button class="btn p" onclick="go(3)">View projects →</button><a class="btn" href="https://github.com/Vignesh123463" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/vignesh-k-b13a0425b" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="kp"><div><b>24</b><span>Projects</span></div><div><b>19</b><span>Power BI dashboards</span></div><div><b>3+</b><span>SQL projects</span></div><div><b>2026</b><span>B.Tech AI &amp; DS</span></div></div>
+</div></section>
+
+<section class="s"><div class="in">
+  <div class="k">01 · About</div>
+  <h2>Turning numbers into clear actions</h2>
+  <p class="lead">Data Analyst with hands-on experience in data cleaning, analysis and dashboard storytelling. I work with SQL, Python, Excel, Power BI and Tableau on a solid base of statistics and data modeling, and I focus on insights that improve decisions and operational efficiency.</p>
+</div></section>
+
+<section class="s"><div class="in sk">
+  <div class="k">02 · Skills</div>
+  <h2>Tools I use every day</h2>
+  <div class="g">
+    <div class="c"><h3>Languages</h3><div class="t"><span>Python</span><span>SQL</span></div></div>
+    <div class="c"><h3>BI &amp; Tools</h3><div class="t"><span>Power BI</span><span>Tableau</span><span>Excel</span><span>MS SQL</span><span>DAX</span><span>Power Query</span></div></div>
+    <div class="c"><h3>Analytics</h3><div class="t"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span></div></div>
+    <div class="c"><h3>Strengths</h3><div class="t"><span>Data Cleaning</span><span>Visualization</span><span>Dashboarding</span><span>Statistics</span></div></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="in">
+  <div class="k">03 · Featured Power BI</div>
+  <h2>Dashboards that answer real questions</h2>
+  <div class="g" id="f1"></div>
+  <p class="note">GitHub links open the repository directly where available; otherwise they open my repository list filtered by project name.</p>
+</div></section>
+
+<section class="s"><div class="in">
+  <div class="k">04 · More Power BI</div>
+  <h2>More dashboards</h2>
+  <div id="f2"></div>
+</div></section>
+
+<section class="s"><div class="in">
+  <div class="k">05 · SQL</div>
+  <h2>SQL analysis projects</h2>
+  <div class="g" id="f3"></div>
+</div></section>
+
+<section class="s"><div class="in">
+  <div class="k">06 · Python</div>
+  <h2>Python projects</h2>
+  <div class="g" id="f4"></div>
+</div></section>
+
+<section class="s"><div class="in">
+  <div class="k">07 · Education</div>
+  <h2>Education</h2>
+  <div class="ed"><b>B.Tech AI &amp; Data Science</b><p>Dhanalakshmi Srinivasan College of Engineering, Coimbatore</p><p>2022 – 2026 · CGPA 7.89/10</p></div>
+  <div class="ed"><b>Higher Secondary Certificate (HSC)</b><p>Sri Vidhya Mandhir Matriculation Higher Secondary School, Thuraiyur</p><p>2021 – 2022 · 70%</p></div>
+</div></section>
+
+<section class="s"><div class="in">
+  <div class="k">08 · Contact</div>
+  <h2>Open to Data Analyst opportunities</h2>
+  <p class="lead">Hiring for a Data Analyst role? I would be glad to connect.</p>
+  <div class="row"><a class="btn p" href="mailto:karuppannanvignesh10@gmail.com">✉️ Email</a><a class="btn" href="tel:+917094353220">📱 +91 7094353220</a><a class="btn" href="https://www.linkedin.com/in/vignesh-k-b13a0425b" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Vignesh123463" target="_blank" rel="noopener">GitHub</a></div>
+  <p class="note">📍 Tiruchirappalli · karuppannanvignesh10@gmail.com</p>
+</div></section>
+</div>
+
+<div class="bar">
+  <button class="nb" id="pv" aria-label="Previous">←</button>
+  <div class="mid"><small id="ct"></small><div class="dots" id="dots"></div></div>
+  <button class="nb" id="nx" aria-label="Next">→</button>
+</div>
+
+<script>
+var GH="https://github.com/Vignesh123463",R=GH+"/";
+// [title, question, tools, detail, search keyword, direct repo]
+var A=[
+["Amazon vs Flipkart Performance","Which platform wins on revenue and delivery?","Power BI · DAX","₹56.41M net revenue across 500 orders; category sales, delivery, monthly trends","amazon"],
+["EV Sales Dashboard, India 2015–2025","Which states lead EV adoption?","Power BI · DAX · Power Query","State-wise EV sales by vehicle category with DAX measures","ev"],
+["Air Quality Index Analysis 2020–2026","How does pollution vary across cities?","Power BI","City and state AQI by severity, linked to public health impact","aqi"],
+["Healthcare Analytics & Patient Forecast","How many patients are coming next?","Power BI","Patient counts, hospital performance, disease trends, forecasted visits","health"],
+["Chennai–Tamil Nadu Flight Analysis (IndiGo)", "How are Chennai and five Tamil Nadu cities connected?", "Power BI", "IndiGo arrivals and departures with flight numbers, timings and seat capacity", "", "https://github.com/Vignesh123463/Chennai-Domestic-Flight-Arrival-Departure-Analysis-IndiGo-Power-BI-"],
+["Tamil Nadu Election Results 2026","Who won where, and by how much?","Power BI","Party-wise seats, constituency results, votes and winning margins","election"],
+["Multi-Disease Analysis – Tamil Nadu", "Which districts report the most cases?", "Power BI", "Heart, Kidney, Liver and Lung cases across 38 districts by gender and year", "", "https://github.com/Vignesh123463/Multi-Disease-Case-Analysis-Tamil-Nadu-Districts-Power-BI-"],
+["IT Job Market Analysis", "Which IT roles are in demand?", "Power BI", "Roles compared by salary, category, demand level and key skills", "", "https://github.com/Vignesh123463/IT-Job-Market-Role-Demand-Analysis-Dashboard-Power-BI-"],
+["Prime Video Tamil Movies Analysis", "Which movies lead on ratings and views?", "Power BI", "36 movies by lead actor, genre and release year (sample data)", "", "https://github.com/Vignesh123463/Prime-Video-Tamil-Movies-Ratings-Views-Analysis-Power-BI-"],
+["A. R. Rahman Spotify Analysis", "Which songs are streamed most?", "Power BI", "Three-page dashboard on his top 50 Tamil songs by streams, movies, singers and duration", "", "https://github.com/Vignesh123463/A.-R.-Rahman-Top-50-Tamil-Songs-Spotify-Analysis-Power-BI-"]];
+var B=[["Hardik Pandya IPL Analysis","hardik"],["Sales & Profit: Superstore","superstore"],["Crime Pattern Analysis","crime"],["Hospital Resource & Capacity","hospital"],["Digital Media & Music","music"],["India Electricity Consumption","electricity"],["Smartphone Market 2025 vs 2026","smartphone"],["Sales & Business Performance","sales"],["Food Production Forecast","food"]];
+var S=[
+["Hotel Reservation Analysis","Which room types and channels drive revenue?","SQL","18 reservations, 11 cities; revenue, pricing, payments, window functions","hotel",R+"hotel-reservation-analysis"],
+["House Price Analysis","How do prices vary across Tamil Nadu cities?","SQL","Location-wise averages, size and age trends, window-function ranking","house",R+"House-Price-Analysis-using-SQL"],
+["Movie Revenue & Rating Analysis","Which genres and years rate best?","SQL","Ratings, duration, reviews, viewership and recommendation scores","movie",R+"Movie-Data-Analysis-using-SQL"]];
+var Y=[
+["AI Traffic Pattern Prediction","Can congestion be predicted?","Python","Analyzed traffic data to predict congestion","traffic"],
+["Data Cleaning & Preprocessing","How do you make messy data trustworthy?","Python · Excel","Missing values, duplicates, formats, data types, consistency checks","clean"]];
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function url(kw,r){return r||(GH+"?tab=repositories&q="+kw)}
+function cards(arr){return arr.map(function(d){
+ return '<div class="c"><h3>'+esc(d[0])+'</h3><p class="q">'+esc(d[1])+'</p><div class="t">'+d[2].split(" · ").map(function(x){return '<span>'+x+'</span>'}).join("")+'</div><p>'+esc(d[3])+'</p><a class="l" target="_blank" rel="noopener" href="'+url(d[4],d[5])+'">View on GitHub →</a></div>'}).join("")}
+document.getElementById("f1").innerHTML=cards(A);
+document.getElementById("f2").innerHTML=B.map(function(d){return '<a class="pill" target="_blank" rel="noopener" href="'+url(d[1])+'">'+esc(d[0])+' ↗</a>'}).join("");
+document.getElementById("f3").innerHTML=cards(S);
+document.getElementById("f4").innerHTML=cards(Y);
+
+var sl=[].slice.call(document.querySelectorAll(".s")),i=0,N=sl.length;
+var dots=document.getElementById("dots");
+dots.innerHTML=sl.map(function(_,k){return '<i data-k="'+k+'"></i>'}).join("");
+[].forEach.call(dots.children,function(d){d.onclick=function(){go(+d.getAttribute("data-k"))}});
+function go(n){
+ n=Math.max(0,Math.min(N-1,n));
+ sl.forEach(function(s,k){s.classList.toggle("on",k===n);s.classList.toggle("out",k<n)});
+ [].forEach.call(dots.children,function(d,k){d.classList.toggle("on",k===n)});
+ document.getElementById("ct").textContent=(n+1)+" / "+N;
+ document.getElementById("pv").disabled=n===0;document.getElementById("nx").disabled=n===N-1;
+ sl[n].scrollTop=0;i=n;
+}
+document.getElementById("pv").onclick=function(){go(i-1)};
+document.getElementById("nx").onclick=function(){go(i+1)};
+document.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="PageDown")go(i+1);if(e.key==="ArrowLeft"||e.key==="PageUp")go(i-1)});
+var x0=0,y0=0;
+document.addEventListener("touchstart",function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+document.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?i+1:i-1)},{passive:true});
+go(0);
+</script>
+</body>
+</html>
